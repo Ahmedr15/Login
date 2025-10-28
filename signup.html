@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="website container w-50 justify-content-center p-4 text-center">
+        <header>
+            <h2 class="">Smart Login System</h2>
+        </header>
+        <div class="inputs p-2 row g-3 mt-3">
+            <input class="text-white" type="text" name="name" id="N" placeholder="Enter your name" required>
+            <input class="text-white" type="email" name="email" id="EM" placeholder="Enter your email" required>
+            <input class="text-white" type="PASS" name="password" id="PASS" placeholder="Enter Password" required>
+        </div>
+        <div class="mt-2" id="msg">
+
+        </div>
+        <a><button onclick="sign_up()" type="submit" class="w-100 mt-4 p-2 rounded">Sign Up</button></a>
+        <p class="text-white mt-3">Don’t have an account?<a href="index.html" class="text-primary"> Signin</a></p>
+    </div>
+    <script src="js/index.js"></script>
+</body>
+
+</html>

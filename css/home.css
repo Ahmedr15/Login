@@ -1,0 +1,30 @@
+body{
+    background-color: #24353F;
+}
+nav{
+    box-shadow: 10px 0px 5px 5px;
+}
+nav h3{
+    margin-left: 10%;
+}
+nav a{
+    margin-right: 10% !important;
+}
+nav button{
+    background-color: transparent !important;
+    color: grey;
+    border-style: solid;
+    transition: background-color;
+}
+nav button:hover{
+    background-color: #FFC107 !important;
+    color: white;
+}
+.welcome_message{
+    margin-top: 15%;
+    box-shadow: 0px 0px 5px 5px;
+    color: #1897AC !important;
+}
+p{
+    color: #1897AC !important;
+}
